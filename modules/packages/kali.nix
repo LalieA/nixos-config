@@ -184,7 +184,7 @@ let
         # rdpy
 
         ## SNIFFING & SPOOFING
-
+        ettercap
         bettercap
         dnschef
         dsniff
